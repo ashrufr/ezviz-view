@@ -2,7 +2,7 @@
 name = "ezviz-view"
 version = "0.1.0"
 edition = "2021"
-description = "Multi-camera RTSP viewer for EZVIZ / Hikvision cameras on Linux"
+description = "Multi-camera RTSP viewer for EZVIZ / Hikvision / JOOAN cameras on Linux"
 
 [dependencies]
 anyhow = "1"
